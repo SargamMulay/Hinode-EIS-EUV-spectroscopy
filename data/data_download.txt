@@ -1,0 +1,14 @@
+Download the EIS data
+
+The tutorial uses Hinode/EIS Level-1 HDF5 observations from 4 April 2019, starting at 13:15:13 UT. 
+
+Download both header and spectral data Level-1 HDF5 files from the NRL EIS data archive:
+
+eis_20190404_131513.head.h5 (header and spectral window metadata)
+eis_20190404_131513.data.h5 (spectral data)
+
+Save them in the data/ folder. 
+
+These files are not included in this repository because data files are large, and GitHub rejects files over 100 MB. 
+
+More information on the file format is in the EISPAC data guide.
