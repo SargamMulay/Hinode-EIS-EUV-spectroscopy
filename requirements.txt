@@ -1,0 +1,10 @@
+# Python packages needed to run Hinode_EIS_Python_tutorial.ipynb
+# Install with:  pip install -r requirements.txt
+# Tested with Python 3.12
+
+numpy
+matplotlib
+eispac>=0.99
+
+# To open and run the notebook
+jupyterlab
