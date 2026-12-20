@@ -41,7 +41,7 @@ Download this repository with the green **Code → Download ZIP** button on GitH
 
 ```bash
 git clone https://github.com/SargamMulay/hinode-eis-tutorial.git
-cd hinode-eis-tutorial
+cd hinode-eis-euv_spectroscopy
 ```
 
 ### 2. Install the Python packages
