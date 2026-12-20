@@ -21,16 +21,16 @@ The tutorial was developed for the Undergraduate Astronomy Honours Laboratory pr
 ## Repository layout
 
 ```
-hinode-eis-tutorial/
+hinode-eis-euv_spectroscopy/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
 ├── notebooks/
 │   └── Hinode_EIS_Python_tutorial.ipynb
-       └── Hinode_EIS_Python_tutorial.ipynb
+    └── Astronomy_Lab_tasks.ipynb
 ├── images/        figures shown in the notebook
-└── data/             put the downloaded EIS files here (not stored on GitHub)
-└── slides/          slides
+└── data/          put the downloaded EIS files here (not stored on GitHub)
+└── slides/        slides
 ```
 
 ## Getting started
