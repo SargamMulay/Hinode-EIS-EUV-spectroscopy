@@ -21,7 +21,7 @@ The tutorial was developed for the Undergraduate Astronomy Honours Laboratory pr
 ## Repository layout
 
 ```
-hinode-eis-euv_spectroscopy/
+hinode-eis-euv-spectroscopy/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
@@ -41,7 +41,7 @@ Download this repository with the green **Code → Download ZIP** button on GitH
 
 ```bash
 git clone https://github.com/SargamMulay/hinode-eis-tutorial.git
-cd hinode-eis-euv_spectroscopy
+cd hinode-eis-euv-spectroscopy
 ```
 
 ### 2. Install the Python packages
