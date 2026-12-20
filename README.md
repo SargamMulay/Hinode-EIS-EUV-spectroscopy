@@ -40,7 +40,7 @@ hinode-eis-euv-spectroscopy/
 Download this repository with the green **Code → Download ZIP** button on GitHub, or clone it:
 
 ```bash
-git clone https://github.com/SargamMulay/hinode-eis-euv_spectroscopy.git
+git clone https://github.com/SargamMulay/hinode-eis-euv-spectroscopy.git
 cd hinode-eis-euv-spectroscopy
 ```
 
