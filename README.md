@@ -108,7 +108,7 @@ The code in this repository is released under the [MIT License](LICENSE).
 
 Hinode is a Japanese mission developed and launched by ISAS/JAXA, with NAOJ as a
 domestic partner and NASA and UKSA as international partners.
-EIS data analysis uses [EISPAC](https://github.com/USNRL/eispac), developed at the
+EIS data analysis uses [EISPAC](https://eispac.readthedocs.io/en/latest/index.html), developed at the
 U.S. Naval Research Laboratory.
 
 ## Contact and Author
